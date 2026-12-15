@@ -120,6 +120,12 @@ variable "lambda_timeout" {
   description = "The amount of time Reporter Lambda Function has to run in seconds."
 }
 
+variable "lambda_memory_size" {
+  type        = number
+  default     = 128
+  description = "The amount of memory, in MB, the Reporter Lambda Function has. Lambda gives CPU in proportion to it."
+}
+
 variable "lambda_description" {
   type        = string
   default     = "Send reports to the Kosli app"

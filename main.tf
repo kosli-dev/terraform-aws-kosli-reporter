@@ -14,6 +14,7 @@ module "reporter_lambda" {
   role_permissions_boundary = var.role_permissions_boundary
   role_path                 = var.role_path
   timeout                   = var.lambda_timeout
+  memory_size               = var.lambda_memory_size
   create_package            = true
   ignore_source_code_hash   = var.ignore_source_code_hash
   publish                   = true
